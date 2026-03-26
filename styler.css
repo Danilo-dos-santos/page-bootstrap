@@ -1,0 +1,42 @@
+            body {
+            background-color: #5f2c82;
+        }
+
+        .login-card {
+            border-radius: 20px;
+            overflow: hidden;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .login-img {
+            background: url('metal.jpg') no-repeat center;
+            background-size: cover;
+            min-height: 50%;
+        }
+
+        .btn-custom {
+            background-color: #5f2c82;
+            color: white;
+        }
+
+        .btn-custom:hover {
+            background-color: blueviolet;
+        }
+
+        .icon-input {
+            position: relative;
+        }
+
+        .icon-input span {
+            position: absolute;
+            top: 50%;
+            left: 10px;
+            transform: translateY(-50%);
+            color: gray;
+        }
+
+        .icon-input input {
+            padding-left: 40px;
+        }
+   
